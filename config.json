@@ -1,0 +1,61 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "433776f6-3da7-412b-8283-543f8a8db883",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "{\n",
+    "    \"Distance\": {\n",
+    "        \"base_unit\": \"m\",\n",
+    "        \"units\": {\n",
+    "            \"meter\": {\"abbr\": \"m\", \"ratio_to_base\": 1.0},      #abbr= abbreviations\n",
+    "            \"kilometer\": {\"abbr\": \"km\", \"ratio_to_base\": 1000.0},\n",
+    "            \"mile\": {\"abbr\": \"mi\", \"ratio_to_base\": 1609.34},\n",
+    "            \"foot\": {\"abbr\": \"ft\", \"ratio_to_base\": 0.3048}\n",
+    "        }\n",
+    "    },\n",
+    "    \"Volume\": {\n",
+    "        \"base_unit\": \"L\",\n",
+    "        \"units\": {\n",
+    "            \"liter\": {\"abbr\": \"L\", \"ratio_to_base\": 1.0},\n",
+    "            \"milliliter\": {\"abbr\": \"ml\", \"ratio_to_base\": 0.001},\n",
+    "            \"gallon\": {\"abbr\": \"gal\", \"ratio_to_base\": 3.78541}\n",
+    "        }\n",
+    "    },\n",
+    "    \"Temperature\": {\n",
+    "        \"base_unit\": \"C\",\n",
+    "        \"units\": {\n",
+    "            \"celsius\": {\"abbr\": \"C\", \"ratio_to_base\": \"special\"},\n",
+    "            \"fahrenheit\": {\"abbr\": \"F\", \"ratio_to_base\": \"special\"},\n",
+    "            \"kelvin\": {\"abbr\": \"K\", \"ratio_to_base\": \"special\"}\n",
+    "        }\n",
+    "    }\n",
+    "}"
+   ]
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.5"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
